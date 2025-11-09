@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///home/turbo/Desktop/Job-Importer/client/app/layout.tsx"],"sourcesContent":["import type React from \"react\";\nimport type { Metadata } from \"next\";\nimport \"./index.css\";\n\nexport const metadata: Metadata = {\n  title: \"Job Importer - Admin Dashboard\",\n  description: \"Scalable job import system with queue processing\",\n};\n\nexport default function RootLayout({ children }: { children: React.ReactNode }) {\n  return (\n    <html lang=\"en\">\n      <body>\n        <div className=\"min-h-screen\">{children}</div>\n      </body>\n    </html>\n  );\n}\n"],"names":[],"mappings":";;;;;;;;;AAIO,MAAM,WAAqB;IAChC,OAAO;IACP,aAAa;AACf;AAEe,SAAS,WAAW,EAAE,QAAQ,EAAiC;IAC5E,qBACE,sRAAC;QAAK,MAAK;kBACT,cAAA,sRAAC;sBACC,cAAA,sRAAC;gBAAI,WAAU;0BAAgB;;;;;;;;;;;;;;;;AAIvC","debugId":null}},
+    {"offset": {"line": 44, "column": 0}, "map": {"version":3,"sources":["file:///home/turbo/Desktop/Job-Importer/client/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,wJACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0],"debugId":null}}]
+}
